@@ -12,7 +12,7 @@
 
 ## Descripción general
 
-Repositorio correspondiente a la **Actividad 4** del curso de Programación Orientada a Objetos (2026-2S), enfocada en el manejo de excepciones, validaciones y lectura de archivos en Java mediante **Interfaz Gráfica de Usuario (GUI)** con Swing[cite: 1, 2, 4, 5, 7].
+Repositorio correspondiente a la **Actividad 4** del curso de Programación Orientada a Objetos (2026-2S), enfocada en el manejo de excepciones, validaciones y lectura de archivos en Java mediante **Interfaz Gráfica de Usuario (GUI)** con Swing
 
 ---
 
