@@ -25,9 +25,3 @@ Repositorio correspondiente a la **Actividad 4** del curso de Programación Orie
 * **Ejercicio 5 (`Ejercicio5`):** Lectura de archivos de texto (`LectorArchivo`) mostrando el contenido original o convertido a mayúsculas con manejo de `IOException` y selector de archivos en GUI (`VentanaEjercicio5`)[cite: 1, 7].
 
 ---
-
-## Ejecución
-
-1. Compila las clases de cada paquete desde la carpeta de fuentes:
-   ```bash
-   javac -d out src/Ejercicio1/*.java src/Ejercicio2/*.java src/Ejercicio3/*.java src/Ejercicio4/*.java src/Ejercicio5/*.java
